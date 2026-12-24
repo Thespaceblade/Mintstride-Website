@@ -1,10 +1,14 @@
-# MINTSTRIDE
+<h1 align="center">Mintstride</h1>
 
-**Fresh Habits. Forward Strides.**
+<p align="center">Fresh Habits. Forward Strides.</p>
 
-Expanding access to oral health for communities that need it most.
+<p align="center">
+  <a href="https://mintstride.org"><b>Visit mintstride.org</b></a>
+</p>
 
----
+<a href="https://mintstride.org"><img src=".github/images/home.jpg" width="100%" alt="Mintstride"></a>
+
+The website for Mintstride: expanding access to oral health for communities that need it most.
 
 ## About
 
