@@ -1,4 +1,10 @@
-<h1 align="center">Mintstride</h1>
+<a href="https://mintstride.org">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+    <source type="image/avif" srcset=".github/images/cover.avif">
+    <img src=".github/images/cover.webp" width="100%" alt="Mintstride: Fresh Habits. Forward Strides.">
+  </picture>
+</a>
 
 <p align="center">Fresh Habits. Forward Strides.</p>
 
